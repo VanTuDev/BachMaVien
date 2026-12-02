@@ -42,7 +42,8 @@
     "health": "Sức khỏe",
     "training": "Huấn luyện",
     "role": "Vai trò",
-    "suitable": "Phù hợp với"
+    "suitable": "Phù hợp với",
+    "maxRider": "Tải trọng khách tối đa"
   },
   "details": {
     "open": "Xem hồ sơ đầy đủ",
@@ -61,103 +62,101 @@
   },
   "horses": {
     "bong": {
-      "breed": "Ngựa bạch nội địa",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Linh vật của trại, hiền lành và quen chụp ảnh.",
-      "color": "Trắng kem toàn thân. Bờm và đuôi màu vàng kem nhạt. Da hồng, nhất là quanh mõm và móng. Mắt màu xanh nhạt.",
-      "appearance": "Nhỏ, thân tròn và đầy đặn, chân ngắn, móng sáng màu, bờm dày rủ xuống trán trông rất bông xù.",
-      "temperament": "Hiền lành, thích nằm nghỉ dưới bóng cây, không sợ người lạ. Có thể ngồi yên cho khách vuốt ve và chụp ảnh lâu.",
-      "health": "Đã tiêm phòng và tẩy giun định kỳ. Vì da hồng và mắt nhạt màu nên Bông rất nhạy cảm với nắng gắt: cần chuồng có mái che, tránh hoạt động ngoài trời từ 11h-15h, và bôi kem chống nắng chuyên dụng lên mõm khi trời nắng.",
-      "training": "Có người dắt đi bộ chậm. Quen với việc đứng tạo dáng, chụp hình.",
+      "color": "Lông xám trắng, nhìn gần như trắng tinh toàn thân. Bờm và đuôi trắng bạc, dài và dày. Da sẫm màu, rõ nhất ở quanh mõm. Mắt nâu đen, móng màu xám đậm.",
+      "appearance": "Thân cân đối và săn chắc, cổ cong cao, chân dài và rắn chắc, móng cứng. Bờm dài bay theo gió khi chạy, rất ăn ảnh.",
+      "temperament": "Điềm tĩnh, chịu khó và bước chân rất vững, đúng chất ngựa Kabardin. Thân thiện, không sợ người lạ, đứng yên cho khách vuốt ve và chụp ảnh lâu được.",
+      "health": "Đã tiêm phòng và tẩy giun định kỳ. Thể trạng khỏe, sức bền tốt. Giống Kabardin quen khí hậu vùng núi mát nên Bông cần chuồng thoáng có quạt và mái che, được bổ sung điện giải những ngày nóng ẩm, và nên hạn chế vận động mạnh từ 11h đến 15h. Ngựa lông xám dễ bị khối u sắc tố khi lớn tuổi, nên cần kiểm tra da quanh đuôi và mõm định kỳ.",
+      "training": "Thuần thục với dây dắt, chạy vòng trong sân cát và cho người cưỡi chậm có người dắt. Đã quen đứng tạo dáng và chụp hình.",
       "role": "Linh vật và gương mặt đại diện của Bách Mã Viên, phụ trách chụp ảnh check-in, concept cưới và sự kiện.",
-      "suitable": "Khách nữ, cặp đôi, trẻ em, khách lần đầu tiếp xúc với ngựa."
+      "suitable": "Khách nữ, cặp đôi, trẻ em (cưỡi có người dắt), khách lần đầu tiếp xúc với ngựa."
     },
     "bo": {
-      "breed": "Ngựa Ta (ngựa nội Bắc Bộ)",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Con ngựa an toàn nhất của trại, rất điềm đạm.",
-      "color": "Trắng xám. Da sẫm màu quanh mõm, mắt và đầu gối, bờm và đuôi trắng ngà.",
-      "appearance": "Chân dài, cổ thẳng, dáng cao so với ngựa nội. Lúc mới nhập Bơ hơi gầy (lộ sườn và xương hông) nên đang được bồi dưỡng bằng cỏ tươi, cám và bổ sung khoáng.",
-      "temperament": "Lớn tuổi nhất đàn nên rất điềm đạm, chậm rãi, gần như không phản ứng với tiếng động lạ. Đây là con ngựa an toàn nhất của trại.",
-      "health": "Được theo dõi răng và móng định kỳ vì đã lớn tuổi. Chỉ làm việc nhẹ như chụp hình, tạo dáng.",
+      "color": "Lông trắng xám. Da sẫm màu quanh mõm, mắt và đầu gối. Bờm và đuôi trắng ngà.",
+      "appearance": "Chân dài, cổ thẳng, thân hình chắc chắn của dòng Kabardin. Lúc mới nhập Bơ hơi gầy (lộ sườn và xương hông) nên đang được bồi dưỡng bằng cỏ tươi, cám và khoáng bổ sung.",
+      "temperament": "Là con lớn tuổi nhất đàn nên Bơ rất điềm đạm, chậm rãi, gần như không phản ứng với tiếng động lạ. Bước chân vững, đúng chất ngựa Kabardin. Đây là con ngựa an toàn nhất của trại.",
+      "health": "Vì đã lớn tuổi nên răng và móng được kiểm tra định kỳ. Cần chuồng thoáng có quạt và mái che, bổ sung điện giải những ngày nóng ẩm. Ngựa lông xám lớn tuổi dễ bị khối u sắc tố, nên cần kiểm tra da quanh đuôi và mõm thường xuyên. Bơ chỉ làm việc nhẹ: chụp hình, tạo dáng và các vòng cưỡi ngắn có người dắt.",
       "training": "Rất thuần, đã quen dây dắt và đeo yên nhiều năm.",
-      "role": "Cưỡi có người dắt quanh sân cho người mới, người lớn tuổi và khách sợ ngựa. Ngoài ra chụp hình đứng cạnh ngựa.",
-      "suitable": "Người mới, người lớn tuổi, trẻ em.",
-      "breedDetail": "Ngựa Ta, ngựa nội vùng trung du Bắc Bộ"
+      "role": "Cưỡi có người dắt quanh sân cho người mới, người lớn tuổi và khách sợ ngựa. Ngoài ra còn đứng chụp hình cùng khách.",
+      "suitable": "Người mới, người lớn tuổi, trẻ em (khách nặng không quá ~68 kg)."
     },
     "bin": {
-      "breed": "Ngựa Bắc Hà",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Trẻ, hiếu động, ngôi sao của video TikTok/Reels.",
       "color": "Hồng mã (nâu đỏ sáng), bờm và đuôi đen.",
-      "marks": "Vệt trắng dài chạy dọc giữa mặt (sọc trán) và hai cổ chân sau trắng.",
-      "appearance": "Trẻ, thân thon, chân dài, tai luôn dựng lên, ánh mắt lanh lợi.",
+      "marks": "Bờm đen, đuôi đen có pha sợi bạch kim, hai cổ chân sau trắng.",
+      "appearance": "Trẻ, thân thon gọn, chân dài và khỏe của dòng Kabardin, tai lúc nào cũng dựng, ánh mắt lanh lợi.",
       "temperament": "Hiếu động, tò mò, học lệnh nhanh. Đôi lúc hơi nghịch nên cần người huấn luyện có kinh nghiệm.",
-      "health": "Đang tuổi sung sức, thể lực rất tốt.",
-      "training": "Đã thuần. Đang được luyện thêm canter (phi nước đại nhẹ) và các bài biểu diễn.",
+      "health": "Đang tuổi sung sức, thể lực và sức bền rất tốt. Cần chuồng thoáng có quạt và mái che, bổ sung điện giải sau các buổi tập vào những ngày nóng ẩm.",
+      "training": "Đã thuần. Đang được luyện thêm canter (phi chậm, nhịp ba) và các bài biểu diễn.",
       "role": "Ngựa cho khóa học cưỡi ngựa từ cơ bản đến nâng cao, đồng thời là ngôi sao của các video TikTok/Reels.",
-      "suitable": "Khách trẻ 18-35 tuổi, khách thích thử thách."
+      "suitable": "Khách trẻ 18–35 tuổi, khách thích thử thách (khách nặng không quá ~68 kg)."
     },
     "bolai": {
-      "breed": "Ngựa lai (nội × ngoại)",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Đầu đàn to khỏe, kéo xe ngựa của trại.",
+      "breedDetail": "Ngựa lai Kabardin, sinh ra và nuôi tại Việt Nam",
       "color": "Hạt dẻ đỏ (đỏ đồng bóng). Bờm cùng màu thân, đuôi đậm hơn một tông.",
-      "marks": "Đốm trắng nhỏ trên trán, hai cổ chân sau trắng (vớ trắng thấp), một vết bớt sẫm màu tròn ở mông trái, đây là dấu hiệu dễ nhận ra nhất.",
-      "appearance": "To khỏe nhất đàn. Ngực sâu, vai và mông nở, cơ đùi rất phát triển, lông bóng mượt.",
-      "temperament": "Điềm tĩnh, tự tin, có vai trò đầu đàn nên các con khác thường đi theo. Không sợ đám đông, tiếng nhạc hay tiếng vỗ tay.",
-      "health": "Thể lực bền, chịu tải được người lớn đến khoảng 85 kg. Vì là ngựa lai nên cần chuồng thông thoáng và tắm mát vào những ngày nắng nóng.",
+      "marks": "Đốm trắng nhỏ trên trán, hai cổ chân sau trắng (vớ trắng thấp). Dấu hiệu dễ nhận ra nhất là một vết bớt sẫm màu hình tròn ở mông trái.",
+      "appearance": "Một trong những con to khỏe nhất đàn. Ngực sâu, vai và mông nở, cơ đùi rất phát triển, lông bóng mượt.",
+      "temperament": "Điềm tĩnh, tự tin, giữ vai trò đầu đàn nên các con khác thường đi theo. Không sợ đám đông, tiếng nhạc hay tiếng vỗ tay.",
+      "health": "Sức bền tốt, đúng chất ngựa Kabardin, chở được khách nặng đến khoảng 76 kg. Giống Kabardin quen khí hậu mát nên Bo cần chuồng thông thoáng và được tắm mát vào những ngày nắng nóng.",
       "training": "Thành thạo walk, trot và canter. Quen các động tác cowboy như quay đầu, dừng gấp và chạy vòng thùng (barrel).",
-      "role": "Kéo xe ngựa là chính (xe chở khách tham quan quanh trang trại, xe hoa cưới). Ngoài ra còn chụp hình concept cowboy.",
-      "suitable": "Khách nam trưởng thành, khách có kinh nghiệm, các buổi biểu diễn.",
-      "breedDetail": "Ngựa lai giữa ngựa nội Việt Nam và ngựa ngoại, sinh và nuôi tại Việt Nam"
+      "role": "Chủ yếu kéo xe ngựa (xe chở khách tham quan quanh trang trại, xe hoa cưới). Ngoài ra còn chụp hình concept cowboy.",
+      "suitable": "Khách trưởng thành, khách có kinh nghiệm, các buổi biểu diễn."
     },
     "bi": {
-      "breed": "Ngựa Bắc Hà (ngựa Mông)",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Bờm đen dài bay đẹp khi phi, chuyên quay slow-motion.",
       "color": "Vàng da bò (vàng sẫm). Bờm, đuôi và bốn chân màu đen.",
-      "marks": "Bờm đen rất dài và dày, gợn sóng. Có lông dài phủ quanh móng chân. Có một sọc sẫm chạy dọc sống lưng.",
+      "marks": "Bờm đen rất dài, dày và gợn sóng. Có lông dài phủ quanh móng chân. Có một sọc sẫm chạy dọc sống lưng.",
       "appearance": "Cổ dày và cong, ngực nở, thân chắc, xương vững, cơ bắp rõ. Khi phi, bờm và đuôi bay rất đẹp.",
       "temperament": "Thân thiện, dễ thương, thích quấn người. Trung thành và ít khi giật mình.",
-      "health": "Khỏe, dẻo dai, leo dốc tốt, chịu lạnh tốt và ít bệnh. Vì lông chân dày nên cần vệ sinh móng thường xuyên để tránh nấm trong mùa mưa ở Đà Nẵng.",
+      "health": "Khỏe, dẻo dai và ít bệnh. Bước chân vững, leo dốc tốt, đúng chất ngựa Kabardin. Giống Kabardin quen khí hậu mát nên Bi cần chuồng thoáng có quạt và mái che, được bổ sung điện giải những ngày nóng ẩm. Vì lông chân dày nên cần vệ sinh móng thường xuyên để tránh nấm trong mùa mưa ở Đà Nẵng.",
       "training": "Thành thạo walk và trot, đã quen chạy tự do trong sân để quay phim.",
       "role": "Ngựa chuyên quay video phi ngựa (slow-motion) và chụp ảnh concept cowboy. Bi cũng được dùng cho cưỡi trải nghiệm và trekking.",
-      "suitable": "Khách trưởng thành, nhóm bạn trẻ, các buổi quay quảng cáo.",
-      "breedDetail": "Ngựa Bắc Hà (ngựa Mông), giống bản địa vùng Tây Bắc"
+      "suitable": "Khách trưởng thành, nhóm bạn trẻ, các buổi quay quảng cáo (khách cưỡi nặng không quá ~72 kg)."
     },
     "bisam": {
-      "breed": "Ngựa Bắc Hà (Lào Cai)",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Ngựa chính của trải nghiệm “Một ngày làm cowboy”.",
       "color": "Hồng mã sẫm. Bờm, đuôi và chân màu đen.",
-      "marks": "Đuôi dày, dài gần chạm khuỷu chân sau. Đây là con đã quen đeo yên cowboy (western saddle) và chăn lót màu vàng.",
-      "appearance": "Thân thon, chân dài và thẳng, dáng đi nhẹ nhàng.",
+      "marks": "Đuôi dày, dài gần chạm khuỷu chân sau. Bí là con đã quen đeo yên cowboy (western saddle) với chăn lót màu vàng.",
+      "appearance": "Thân thon, chân dài và thẳng của dòng Kabardin, dáng đi nhẹ nhàng.",
       "temperament": "Ngoan, điềm tĩnh, rất kiên nhẫn. Đứng yên khi khách lên xuống ngựa và chỉ cúi gặm cỏ khi được cho nghỉ.",
-      "health": "Tốt, móng chắc, đã đóng móng sắt để đi đường mòn.",
+      "health": "Tốt, móng chắc, đã đóng móng sắt để đi đường mòn. Sức bền tốt và bước chân vững, đúng chất ngựa Kabardin. Cần chuồng thoáng có quạt và mái che, bổ sung điện giải sau các chuyến đi dài vào những ngày nóng ẩm.",
       "training": "Thành thạo yên western, walk, trot và đi đường dài.",
       "role": "Ngựa chính cho trải nghiệm “Một ngày làm cowboy”. Khách được tự thắng yên, cưỡi ngựa và chụp ảnh với bộ yên cương western đầy đủ.",
-      "suitable": "Khách trưởng thành, người mới đã qua buổi hướng dẫn cơ bản."
+      "suitable": "Khách trưởng thành, người mới đã qua buổi hướng dẫn cơ bản (khách nặng không quá ~70 kg)."
     },
     "bun": {
-      "breed": "Ngựa lai (nội × ngoại)",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Dáng thể thao nhất đàn, ngựa của huấn luyện viên.",
+      "breedDetail": "Ngựa lai Kabardin, sinh ra và nuôi tại Việt Nam",
       "color": "Hồng mã (nâu đỏ bóng). Bờm và đuôi đen, cẳng chân sẫm màu.",
-      "marks": "Lông bóng nổi rõ từng thớ cơ dưới nắng. Bờm dày, dựng nhẹ khi phi.",
-      "appearance": "Cao lớn, cổ dài và cong, vai và mông rất phát triển. Bún là con có dáng thể thao nhất đàn.",
+      "marks": "Lông bóng, nổi rõ từng thớ cơ dưới nắng. Bờm dày, dựng nhẹ khi phi.",
+      "appearance": "Cao lớn nhất đàn, cổ dài và cong, vai và mông rất phát triển. Bún là con có dáng thể thao nhất đàn.",
       "temperament": "Năng động, ham chạy, phản ứng nhanh. Cần người cưỡi có kinh nghiệm.",
-      "health": "Thể lực và sức bền tốt nhất đàn. Cần được vận động hằng ngày để xả năng lượng.",
+      "health": "Thể lực và sức bền tốt nhất đàn, đúng chất ngựa Kabardin. Cần được vận động hằng ngày để xả năng lượng. Giống Kabardin quen khí hậu mát nên Bún cần chuồng thoáng có quạt và mái che, được bổ sung điện giải sau các buổi tập vào những ngày nóng ẩm.",
       "training": "Thành thạo walk, trot và canter, được luyện phi nước đại.",
-      "role": "Ngựa của huấn luyện viên. Bún được dùng để chụp và quay cảnh phi ngựa (do nhân viên cưỡi) và cho khách có kinh nghiệm cưỡi trong sân.",
-      "suitable": "Khách có kinh nghiệm, học viên khóa nâng cao.",
-      "breedDetail": "Ngựa lai giữa ngựa nội Việt Nam và ngựa ngoại, sinh và nuôi tại Việt Nam"
+      "role": "Ngựa của huấn luyện viên. Bún được dùng để chụp và quay cảnh phi ngựa (do nhân viên cưỡi), và cho khách có kinh nghiệm cưỡi trong sân.",
+      "suitable": "Khách có kinh nghiệm, học viên khóa nâng cao (khách nặng không quá ~78 kg)."
     },
     "bao": {
-      "breed": "Ngựa lai (nội × ngoại)",
+      "breed": "Ngựa lai Kabardin",
       "tagline": "Hiền, kiên nhẫn, hợp cặp đôi và chụp ảnh lãng mạn.",
+      "breedDetail": "Ngựa lai Kabardin, sinh ra và nuôi tại Việt Nam",
       "color": "Hạt dẻ (nâu đỏ đồng), bờm và đuôi cùng tông.",
       "marks": "Ngôi sao trắng nhỏ trên trán và một cổ chân sau màu trắng.",
-      "appearance": "Chân dài, lưng dài, thân hơi thon. Dáng thanh và cao.",
+      "appearance": "Chân dài, lưng dài, thân hơi thon. Dáng thanh và cao của dòng Kabardin.",
       "temperament": "Hiền, điềm đạm, thích gặm cỏ thong thả. Rất kiên nhẫn với người mới.",
-      "health": "Lúc mới nhập Bao hơi gầy nên đang được bổ sung khẩu phần. Đã quen với khí hậu nắng nóng và gió biển nhờ được nuôi ở vùng ven biển.",
+      "health": "Lúc mới nhập Bao hơi gầy nên đang được bổ sung khẩu phần. Dù giống Kabardin quen khí hậu mát, Bao đã thích nghi với nắng nóng và gió biển vì được nuôi ở vùng ven biển. Tuy vậy vẫn cần chuồng có mái che và bổ sung điện giải những ngày nóng ẩm.",
       "training": "Thuần, quen đi trên cát và nước nông.",
       "role": "Cưỡi có người dắt cho người mới (luân phiên với Bơ), và chụp hình concept nhẹ nhàng, lãng mạn.",
-      "suitable": "Cặp đôi, khách du lịch, khách muốn trải nghiệm nhẹ nhàng.",
-      "breedDetail": "Ngựa lai, sinh và nuôi tại Việt Nam"
+      "suitable": "Cặp đôi, khách du lịch, khách muốn trải nghiệm nhẹ nhàng (khách nặng không quá ~75 kg)."
     }
   },
   "listing": {

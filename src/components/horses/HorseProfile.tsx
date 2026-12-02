@@ -25,6 +25,7 @@ export function HorseProfile({ horse }: { horse: Horse }) {
     ...(profile.breedDetail ? [{ label: t("fields.breed"), value: profile.breedDetail }] : []),
     { label: t("fields.source"), value: t(`sources.${horse.source}`) },
     { label: t("fields.sex"), value: t(`sex.${horse.sex}`) },
+    { label: t("fields.maxRider"), value: `~${horse.maxRiderKg} kg` },
     ...detailFields.filter((field) => profile[field]).map((field) => ({ label: t(`fields.${field}`), value: profile[field]! })),
   ];
 
